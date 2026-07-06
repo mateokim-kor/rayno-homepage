@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAYNO — 태양 아래에서 태어난 프리미엄 윈도우 필름</title>
+<meta name="description" content="레이노(RAYNO) — 캘리포니아에서 태어난 프리미엄 윈도우 필름. 자동차·건축용 열차단 필름, 보호 필름, 스마트 필름과 전국 공식 시공점 안내.">
+<meta name="theme-color" content="#F4911C">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RAYNO Korea">
+<meta property="og:title" content="RAYNO — 태양 아래에서 태어난 프리미엄 윈도우 필름">
+<meta property="og:description" content="캘리포니아에서 태어난 프리미엄 윈도우 필름. 자동차·건축용 열차단·보호 필름과 전국 공식 시공점 안내.">
+<meta property="og:image" content="assets/main-visual.webp">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RAYNO — 프리미엄 윈도우 필름">
+<meta name="twitter:description" content="태양 아래에서 태어난 프리미엄 윈도우 필름, 레이노.">
+<meta name="twitter:image" content="assets/main-visual.webp">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Pretendard',system-ui,sans-serif;background:#fbfaf8}
+@keyframes aiHaloSpin{to{transform:rotate(360deg)}}
+@keyframes aiHaloPulse{0%,100%{opacity:.3;transform:scale(.92)}50%{opacity:.62;transform:scale(1.12)}}
+@keyframes fxDrift1{0%,100%{transform:translate(0,0)}50%{transform:translate(3vw,2vw)}}
+@keyframes fxDrift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-2.6vw,-2vw)}}
+.hero-slide{transition:opacity 1.3s ease}
+.hero-dot:hover{background:rgba(255,255,255,.75)!important}
+@keyframes ctaRise{0%{opacity:0;transform:translateY(26px)}100%{opacity:1;transform:translateY(0)}}
+.ai-fab{position:fixed;right:clamp(16px,2.4vw,32px);bottom:clamp(18px,3vh,32px);z-index:1200;display:flex;align-items:center;height:62px;border-radius:100px;background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(255,248,240,.94));-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(228,176,120,.55);box-shadow:0 14px 36px rgba(120,64,12,.16),0 0 0 5px rgba(244,145,28,.05),inset 0 1px 0 rgba(255,255,255,.95);overflow:hidden;animation:ctaRise .8s cubic-bezier(.2,.7,.2,1) .3s both;transition:box-shadow .45s ease,border-color .45s ease}
+.ai-fab.hidden{display:none}
+.ai-fab:hover{box-shadow:0 20px 52px rgba(120,64,12,.24),0 0 0 5px rgba(244,145,28,.11),inset 0 1px 0 rgba(255,255,255,.95);border-color:rgba(232,168,96,.8)}
+.ai-fab-btn{position:relative;display:flex;align-items:center;height:100%;text-decoration:none;cursor:pointer}
+.ai-fab-orb{position:relative;width:62px;height:62px;flex:none;display:flex;align-items:center;justify-content:center}
+.ai-fab-conic{position:absolute;width:54px;height:54px;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,214,150,0),rgba(255,236,205,.95) 12%,rgba(255,196,120,0) 32%,rgba(255,214,150,0) 60%,rgba(255,240,215,.7) 76%,rgba(255,214,150,0) 92%);-webkit-mask:radial-gradient(circle,transparent 23px,#000 24px);mask:radial-gradient(circle,transparent 23px,#000 24px);filter:blur(.6px);animation:aiConicSpin 6s linear infinite;opacity:.7;pointer-events:none}
+.ai-fab-ring{position:absolute;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 38% 30%,#FFF7EC 0%,#FFDDAA 24%,#F7A93E 50%,#EA850F 72%,#BE640B 100%);box-shadow:0 4px 12px rgba(190,100,11,.5),inset 0 -5px 9px rgba(120,58,6,.5),inset 0 4px 7px rgba(255,244,224,.7);animation:aiOrbGlow 4.5s ease-in-out infinite;pointer-events:none}
+.ai-fab-spark{position:relative;z-index:2;filter:drop-shadow(0 1px 2px rgba(150,74,8,.55));animation:aiSparkPulse 3.2s ease-in-out infinite}
+.ai-fab-gloss{position:absolute;width:46px;height:46px;border-radius:50%;background:radial-gradient(ellipse 44% 30% at 44% 24%,rgba(255,255,255,.9),rgba(255,255,255,0) 66%);z-index:3;pointer-events:none}
+.ai-fab-orbit{position:absolute;width:54px;height:54px;z-index:4;animation:aiOrbit 4.2s linear infinite;pointer-events:none}
+.ai-fab-orbit i{position:absolute;top:0;left:50%;width:3.5px;height:3.5px;margin-left:-1.75px;border-radius:50%;background:#fff;box-shadow:0 0 6px 1.5px rgba(255,224,170,.95)}
+.ai-fab-badge{display:inline-flex;align-items:center;justify-content:center;font-family:'Pretendard',sans-serif;font-size:10px;font-weight:800;letter-spacing:.03em;color:#fff;background:linear-gradient(135deg,#F4911C,#C56A0E);padding:2px 6px;border-radius:6px;margin-right:8px;box-shadow:0 2px 6px rgba(244,145,28,.4)}
+@keyframes aiConicSpin{to{transform:rotate(360deg)}}
+@keyframes aiOrbit{to{transform:rotate(360deg)}}
+.ai-fab:hover .ai-fab-ring{animation-duration:2.6s}
+.ai-fab:hover .ai-fab-conic{opacity:1;animation-duration:2.4s}
+.ai-fab:hover .ai-fab-orbit{animation-duration:2.2s}
+.ai-fab:hover .ai-fab-spark{transform:scale(1.1)}
+@keyframes aiOrbGlow{0%,100%{box-shadow:0 4px 12px rgba(190,100,11,.5),0 0 8px 1px rgba(255,182,96,.35),inset 0 -5px 9px rgba(120,58,6,.5),inset 0 4px 7px rgba(255,244,224,.7)}50%{box-shadow:0 5px 16px rgba(190,100,11,.6),0 0 17px 3px rgba(255,192,112,.6),inset 0 -5px 9px rgba(120,58,6,.5),inset 0 4px 7px rgba(255,246,228,.78)}}
+@keyframes aiSparkPulse{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}
+.ai-fab-label{white-space:nowrap;max-width:240px;opacity:1;overflow:hidden;font-family:'Pretendard',sans-serif;font-size:16px;font-weight:600;letter-spacing:-.01em;color:#4a2f12;padding-right:8px;transition:max-width .5s cubic-bezier(.2,.7,.2,1),opacity .4s ease,padding .5s ease}
+.ai-fab.collapsed .ai-fab-label{max-width:0;opacity:0;padding-right:0}
+.ai-fab.collapsed:hover .ai-fab-label{max-width:240px;opacity:1;padding-right:8px}
+.ai-fab-close{flex:none;width:32px;opacity:1;height:32px;margin:0 14px 0 0;padding:0;border:0;border-radius:50%;background:rgba(244,145,28,.13);color:#8a4e12;cursor:pointer;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:width .5s cubic-bezier(.2,.7,.2,1),opacity .4s ease,margin .5s ease,background .25s ease}
+.ai-fab.collapsed .ai-fab-close{width:0;opacity:0;margin-right:0}
+.ai-fab.collapsed:hover .ai-fab-close{width:32px;opacity:1;margin-right:14px}
+.ai-fab-close:hover{background:rgba(244,145,28,.24)}
+@media (max-width:600px){.ai-fab-label,.ai-fab.collapsed:hover .ai-fab-label{max-width:180px}}
+.to-top{position:fixed;left:clamp(16px,2.4vw,32px);bottom:clamp(18px,3vh,32px);z-index:1150;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(26,23,20,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .35s ease,transform .35s cubic-bezier(.2,.7,.2,1),background .25s ease,border-color .25s ease}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:#F4911C;border-color:#F4911C}
+.to-top svg{transition:transform .25s ease}
+.to-top:hover svg{transform:translateY(-2px)}
+@media (max-width:600px){.menu-label{display:none}.menu-bars{width:22px!important;gap:5px!important}#menu-btn{padding:11px;margin:-11px}}
+.lc-card{transition:transform .55s cubic-bezier(.2,.7,.2,1),box-shadow .55s cubic-bezier(.2,.7,.2,1)}
+.lc-card:hover{transform:translateY(-8px)}
+.lc-card:hover .lc-banner{box-shadow:0 34px 64px -26px rgba(20,16,12,.5)}
+.lc-card:hover .lc-img{transform:scale(1.07)}
+.lc-card:hover .lc-arrow{background:#F4911C;border-color:#F4911C;transform:translateX(2px)}
+.lc-img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.lc-arrow{transition:background .35s ease,border-color .35s ease,transform .35s ease,opacity .3s ease}
+.lc-label{transition:opacity .35s ease,transform .4s ease}
+.lc-card:hover .lc-label{transform:translateY(-2px)}
+.lc-cool:hover .lc-label,.lc-cool:hover .lc-arrow{opacity:0}
+.lc-panels{opacity:0;pointer-events:none;transition:opacity .4s ease}
+.lc-cool:hover .lc-panels{opacity:1;pointer-events:auto}
+@media (hover:none){.lc-panels{opacity:1;pointer-events:auto}.lc-cool .lc-label,.lc-cool .lc-arrow{opacity:0}}
+.lc-panel{transition:background .3s ease}
+.lc-panel:hover{background:rgba(244,145,28,.26)!important}
+.lc-punder{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.lc-panel:hover .lc-punder{transform:scaleX(1)}
+.ph-track{scrollbar-width:none;-ms-overflow-style:none}
+.ph-track::-webkit-scrollbar{display:none}
+.ph-card{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.ph-card:hover{transform:translateY(-6px)}
+.ph-card:hover .ph-arrow{background:#F4911C;border-color:#F4911C}
+.ph-arrow{transition:background .3s ease,border-color .3s ease}
+.ph-nav{transition:transform .25s ease,background .25s ease}
+.ph-nav:hover{background:#F4911C;transform:translateY(-50%) scale(1.06)}
+.pt-card{transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s ease,box-shadow .5s cubic-bezier(.2,.7,.2,1)}
+.pt-card:hover{transform:translateY(-6px);border-color:rgba(244,145,28,.5);box-shadow:0 30px 60px -28px rgba(0,0,0,.5)}
+.pt-card:hover .pt-arrow{opacity:1;transform:translateX(0)}
+.pt-arrow{transition:opacity .35s ease,transform .35s ease}
+.pt-img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.pt-card:hover .pt-img{transform:scale(1.06)}
+.pt-card{--mx:50%;--my:50%;--spot:0}
+.pt-card::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;opacity:var(--spot);transition:opacity .35s ease;background:radial-gradient(260px 260px at var(--mx) var(--my),rgba(244,145,28,.26),transparent 62%)}
+.pt-card::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;border-radius:inherit;padding:1.5px;opacity:var(--spot);transition:opacity .35s ease;background:radial-gradient(220px 220px at var(--mx) var(--my),rgba(255,196,120,.95),rgba(244,145,28,.25) 42%,transparent 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.sf-search-btn{transition:transform .2s ease,box-shadow .3s ease}
+.sf-search-btn:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(244,145,28,.4)}
+.ft-link{transition:color .28s ease}
+.ft-link:hover{color:#F4911C}
+@media (max-width:900px){
+.sf-grid{grid-template-columns:1fr!important;gap:32px!important}
+.ft-grid{grid-template-columns:1fr 1fr!important;gap:32px 24px!important}
+}
+@media (max-width:680px){
+.lc-grid{grid-template-columns:1fr!important}
+.pt-grid{grid-template-columns:1fr!important}
+.ft-grid{grid-template-columns:1fr!important}
+.ph-nav{display:none!important}
+}
+.wf-card{transition:box-shadow .35s ease}
+.wf-card img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.wf-card:hover{box-shadow:0 18px 40px rgba(20,16,12,.14)}
+.wf-card:hover img{transform:scale(1.05)}
+.wf-card:hover .wf-arrow{background:#F4911C !important;transform:scale(1.06)}
+.wf-card:hover .wf-arrow svg{stroke:#fff}
+.wf-tab:hover{color:#1a1714}
+.wf-tab-on:hover{color:#fff}
+.wf-close:hover{background:#d4d2ce}
+@media (max-width:900px){.wf-rail{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (max-width:560px){.wf-rail{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:430px){.wf-rail{grid-template-columns:1fr!important}}
+.ft-soc{transition:border-color .3s ease,background .3s ease,color .3s ease,transform .25s ease}
+.ft-soc:hover{border-color:#F4911C;background:#F4911C;color:#1a1005;transform:translateY(-2px)}
+.ft-cta{transition:transform .3s ease,box-shadow .3s ease,filter .3s ease}
+.ft-cta:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(244,145,28,.42);filter:brightness(1.05)}
+.ft-cta:hover .ft-cta-arr{transform:translateX(4px)}
+.dv-row{transition:padding-left .3s ease,color .3s ease}
+.dv-row:hover{padding-left:clamp(10px,1.6vw,22px);color:#F4911C}
+.dv-rowarrow{transition:transform .3s ease,stroke .3s ease}
+.dv-row:hover .dv-rowarrow{stroke:#F4911C;transform:translateX(5px)}
+.ph-more:hover{color:#F4911C}
+.ph-more:hover .ph-more-arrow{transform:translateX(5px)}
+.ph-cta{transition:filter .3s ease}
+.ph-cta:hover{filter:brightness(1.05)}
+.ph-cta:hover .ph-more-arrow{transform:translateX(6px)}
+.mn-close:hover{background:#1a1714!important;border-color:#1a1714!important;color:#fff!important}
+.mn-col-link:hover{color:#F4911C!important}
+@media (max-width:900px){.mn-cols{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (max-width:560px){.mn-cols{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+#menu-btn:hover span{opacity:.82}
+.rn-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);z-index:1400;background:rgba(26,23,20,.96);color:#fff;font-family:'Pretendard',sans-serif;font-size:14px;font-weight:500;letter-spacing:-.01em;padding:13px 24px;border-radius:100px;box-shadow:0 12px 34px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .35s cubic-bezier(.2,.7,.2,1);white-space:nowrap}
+.rn-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</helmet>
+
+<div id="bg-fx" aria-hidden="true" style="position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:#fbfaf8">
+<div style="position:absolute;top:-14%;left:-10%;width:52vw;height:52vw;border-radius:50%;background:radial-gradient(circle,rgba(244,145,28,.11),rgba(244,145,28,0) 62%);will-change:transform;animation:fxDrift1 26s ease-in-out infinite"></div>
+<div style="position:absolute;bottom:-16%;right:-12%;width:58vw;height:58vw;border-radius:50%;background:radial-gradient(circle,rgba(214,120,10,.10),rgba(214,120,10,0) 60%);will-change:transform;animation:fxDrift2 32s ease-in-out infinite"></div>
+<div style="position:absolute;top:42%;right:16%;width:40vw;height:40vw;border-radius:50%;background:radial-gradient(circle,rgba(244,145,28,.06),rgba(244,145,28,0) 65%);will-change:transform;animation:fxDrift1 38s ease-in-out infinite reverse"></div>
+<div id="fx-spot-removed" style="display:none"></div>
+<div style="position:absolute;inset:0;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);background-size:160px 160px;opacity:.05;mix-blend-mode:multiply"></div>
+</div>
+
+<section data-screen-label="Hero" style="position:relative;width:100%;height:100vh;height:100svh;min-height:640px;overflow:hidden;background:#1c1c1c;color:#fff;font-family:'Pretendard',sans-serif">
+<div style="position:absolute;inset:0;overflow:hidden">
+<img src="assets/main-visual.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center">
+<video id="hero-video" muted autoplay loop playsinline preload="auto" poster="assets/main-visual.webp" src="https://pub-3d49c0c9dee243d2b791f26a0c4f9aef.r2.dev/0707_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EC%98%81%EC%83%81.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.1s ease"></video>
+</div>
+<div style="position:absolute;top:0;left:0;right:0;height:240px;background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,0))"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:50%;background:linear-gradient(to top,rgba(0,0,0,.55) 0%,rgba(0,0,0,.26) 30%,rgba(0,0,0,0) 100%)"></div>
+<div style="position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:clamp(22px,3.2vw,46px) clamp(24px,4vw,58px)">
+<img src="assets/rayno-logo.png" alt="RAYNO" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:clamp(24px,2.2vw,34px)">
+<button id="menu-btn" aria-label="메뉴 열기" style="display:flex;align-items:center;gap:9px;background:transparent;border:0;padding:0;cursor:pointer;color:#fff">
+<span class="menu-bars" style="display:flex;flex-direction:column;gap:6px;width:28px">
+<span style="height:3px;background:#fff;border-radius:2px;display:block"></span>
+<span style="height:3px;background:#fff;border-radius:2px;display:block"></span>
+<span style="height:3px;background:#fff;border-radius:2px;display:block"></span>
+</span>
+<span class="menu-label" style="font-family:'Pretendard',sans-serif;font-weight:600;font-size:clamp(17px,1.4vw,21px);letter-spacing:.1em;color:#fff">MENU</span>
+</button>
+<button aria-label="언어 선택: 한국어" style="display:flex;align-items:center;gap:7px;background:transparent;border:0;padding:0;cursor:pointer;color:#fff;font-family:'Pretendard',sans-serif">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3.5 9.5h17M3.5 14.5h17"/><path d="M12 3c2.5 2.4 2.5 15.6 0 18M12 3c-2.5 2.4-2.5 15.6 0 18"/></svg>
+<span style="font-size:clamp(14px,1.15vw,16px);font-weight:600;letter-spacing:.06em">KR</span>
+<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2.4"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+</div>
+<div data-reveal style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px">
+<h1 style="font-family:'Pretendard';font-weight:800;font-size:clamp(46px,7.2vw,108px);line-height:.96;letter-spacing:-.02em;margin:0;text-shadow:0 2px 34px rgba(0,0,0,.4)">Born in California</h1>
+<div style="font-size:clamp(20px,2.4vw,36px);font-weight:400;letter-spacing:.01em;margin-top:14px;text-shadow:0 2px 18px rgba(0,0,0,.4)">Window Film</div>
+</div>
+</section>
+
+<div class="ai-fab" id="ai-fab">
+<a class="ai-fab-btn" href="#ai-recommend" aria-label="내 차에 맞는 필름 찾기">
+<span class="ai-fab-orb">
+<span class="ai-fab-conic"></span>
+<span class="ai-fab-ring"></span>
+<span class="ai-fab-gloss"></span>
+<span class="ai-fab-orbit"><i></i></span>
+<svg class="ai-fab-spark" width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l1.7 6.6L20 10l-6.3 1.4L12 18l-1.7-6.6L4 10l6.3-1.4z"/><path d="M19 3l.7 2.4L22 6l-2.3.6L19 9l-.7-2.4L16 6l2.3-.6z" opacity=".85"/></svg>
+</span>
+<span class="ai-fab-label"><b class="ai-fab-badge">AI</b>내 차에 맞는 필름 찾기</span>
+</a>
+<button class="ai-fab-close" id="ai-fab-close" aria-label="닫기">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+</button>
+</div>
+
+<button class="to-top" id="to-top" aria-label="맨 위로">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<section data-screen-label="Lineup" style="background:transparent;color:#1a1714;position:relative;z-index:1;padding:clamp(44px,6vw,84px) clamp(24px,5vw,80px);font-family:'Pretendard',sans-serif">
+<div class="lc-grid" style="max-width:1320px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,30px)">
+
+<a href="#skincare-uv420" data-reveal class="lc-card" style="text-decoration:none;color:inherit;display:block">
+<div class="lc-banner" style="position:relative;aspect-ratio:1.5/1;border-radius:0;overflow:hidden;background:#1a1714">
+<img class="lc-img" src="assets/skincare.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%">
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,6,.78) 0%,rgba(10,8,6,.16) 52%,rgba(10,8,6,.04) 100%)"></div>
+<div style="position:absolute;left:0;right:0;top:0;height:42%;background:linear-gradient(to bottom,rgba(0,0,0,.42),rgba(0,0,0,0))"></div>
+<div style="position:absolute;left:24px;top:22px;display:flex;flex-direction:column;align-items:flex-start;gap:8px">
+<div style="display:flex;align-items:center;gap:10px">
+<span style="width:22px;height:2px;background:#F4911C;border-radius:2px;box-shadow:0 0 8px rgba(244,145,28,.5)"></span>
+<span style="font-family:'Pretendard',sans-serif;font-weight:600;font-size:clamp(17px,1.7vw,22px);text-transform:uppercase;letter-spacing:.05em;color:#fff;line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.55)">SKIN CARE</span>
+</div>
+</div>
+<div class="lc-label" style="position:absolute;left:26px;bottom:24px;font-family:'Pretendard',sans-serif;font-size:clamp(12px,1.05vw,15px);font-weight:600;color:rgba(255,255,255,.92);letter-spacing:.02em;text-shadow:0 2px 12px rgba(0,0,0,.5)">UV420</div>
+<div class="lc-arrow" style="position:absolute;right:24px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+</div>
+</a>
+
+<div data-reveal class="lc-card lc-cool" style="color:inherit;display:block;cursor:pointer">
+<div class="lc-banner" style="position:relative;aspect-ratio:1.5/1;border-radius:0;overflow:hidden;background:#14181c">
+<img class="lc-img" src="assets/cool.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center">
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(8,11,14,.8) 0%,rgba(8,11,14,.16) 52%,rgba(8,11,14,.04) 100%)"></div>
+<div style="position:absolute;left:0;right:0;top:0;height:42%;background:linear-gradient(to bottom,rgba(0,0,0,.42),rgba(0,0,0,0))"></div>
+<div style="position:absolute;left:24px;top:22px;z-index:4;display:flex;align-items:center;gap:10px">
+<span style="width:22px;height:2px;background:#F4911C;border-radius:2px;box-shadow:0 0 8px rgba(244,145,28,.5)"></span>
+<span style="font-family:'Pretendard',sans-serif;font-weight:600;font-size:clamp(17px,1.7vw,22px);text-transform:uppercase;letter-spacing:.05em;color:#fff;line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.55)">COOL</span>
+</div>
+<div class="lc-label" style="position:absolute;left:26px;right:80px;bottom:24px;font-family:'Pretendard',sans-serif;font-size:clamp(12px,1.05vw,15px);font-weight:600;color:rgba(255,255,255,.92);letter-spacing:.02em;line-height:1.4;text-shadow:0 2px 12px rgba(0,0,0,.5)">ULTINUM / 팬텀 F / 팬텀 S</div>
+<div class="lc-arrow" style="position:absolute;right:24px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<a href="ULTINUM.dc.html" aria-label="COOL 대표 제품" style="position:absolute;inset:0;z-index:1;text-decoration:none"></a>
+<div class="lc-panels" style="position:absolute;inset:0;z-index:2;display:grid;grid-template-columns:repeat(3,1fr)"><a class="lc-panel" href="ULTINUM.dc.html" style="position:relative;display:flex;align-items:center;justify-content:center;text-decoration:none;background:rgba(10,14,18,.4);border-right:1px solid rgba(255,255,255,.22);"><span style="display:flex;flex-direction:column;align-items:center;gap:7px;color:#fff;font-weight:600;font-size:clamp(15px,1.5vw,20px);letter-spacing:-.01em;text-shadow:0 2px 12px rgba(0,0,0,.55)">얼티넘<span class="lc-punder" style="width:30px;height:2px;border-radius:2px;background:#F4911C;transform:scaleX(0)"></span></span></a><a class="lc-panel" href="phantom-f.dc.html" style="position:relative;display:flex;align-items:center;justify-content:center;text-decoration:none;background:rgba(10,14,18,.4);border-right:1px solid rgba(255,255,255,.22);"><span style="display:flex;flex-direction:column;align-items:center;gap:7px;color:#fff;font-weight:600;font-size:clamp(15px,1.5vw,20px);letter-spacing:-.01em;text-shadow:0 2px 12px rgba(0,0,0,.55)">팬텀 F<span class="lc-punder" style="width:30px;height:2px;border-radius:2px;background:#F4911C;transform:scaleX(0)"></span></span></a><a class="lc-panel" href="phantom-s.dc.html" style="position:relative;display:flex;align-items:center;justify-content:center;text-decoration:none;background:rgba(10,14,18,.4);"><span style="display:flex;flex-direction:column;align-items:center;gap:7px;color:#fff;font-weight:600;font-size:clamp(15px,1.5vw,20px);letter-spacing:-.01em;text-shadow:0 2px 12px rgba(0,0,0,.55)">팬텀 S<span class="lc-punder" style="width:30px;height:2px;border-radius:2px;background:#F4911C;transform:scaleX(0)"></span></span></a></div>
+</div>
+</div>
+
+<a href="STRA.dc.html" data-reveal class="lc-card" style="text-decoration:none;color:inherit;display:block">
+<div class="lc-banner" style="position:relative;aspect-ratio:1.5/1;border-radius:0;overflow:hidden;background:#1a1718">
+<img class="lc-img" src="assets/design.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center">
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,9,.78) 0%,rgba(10,8,9,.16) 52%,rgba(10,8,9,.04) 100%)"></div>
+<div style="position:absolute;left:0;right:0;top:0;height:42%;background:linear-gradient(to bottom,rgba(0,0,0,.42),rgba(0,0,0,0))"></div>
+<div style="position:absolute;left:24px;top:22px;display:flex;flex-direction:column;align-items:flex-start;gap:8px">
+<div style="display:flex;align-items:center;gap:10px">
+<span style="width:22px;height:2px;background:#F4911C;border-radius:2px;box-shadow:0 0 8px rgba(244,145,28,.5)"></span>
+<span style="font-family:'Pretendard',sans-serif;font-weight:600;font-size:clamp(17px,1.7vw,22px);text-transform:uppercase;letter-spacing:.05em;color:#fff;line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.55)">DESIGN</span>
+</div>
+</div>
+<div class="lc-label" style="position:absolute;left:26px;bottom:24px;font-family:'Pretendard',sans-serif;font-size:clamp(12px,1.05vw,15px);font-weight:600;color:rgba(255,255,255,.92);letter-spacing:.02em;text-shadow:0 2px 12px rgba(0,0,0,.5)">STRA</div>
+<div class="lc-arrow" style="position:absolute;right:24px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+</div>
+</a>
+
+</div>
+</section>
+
+
+<section data-screen-label="Philosophy" style="background:transparent;color:#1a1714;position:relative;z-index:1;padding:clamp(40px,6vw,88px) clamp(24px,5vw,80px) clamp(56px,7vw,104px);font-family:'Pretendard',sans-serif">
+<div style="max-width:1320px;margin:0 auto">
+<div data-reveal style="text-align:center;margin-bottom:clamp(28px,3.4vw,48px)">
+<h2 id="philo-title" style="font-size:clamp(26px,3.6vw,46px);font-weight:800;letter-spacing:-.02em;margin:0;background-image:linear-gradient(100deg,#F4911C 0%,#E68410 26%,#2a2622 58%);background-size:240% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#2a2622;transition:background-position .18s linear">태양을 마주하는 가장 대담한 시선</h2>
+</div>
+
+<div style="position:relative;padding:0 clamp(14px,5vw,64px)">
+<div class="ph-track" style="display:flex;gap:clamp(16px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:0 4px;padding:10px 4px">
+
+<div data-ph-card data-reveal class="ph-card" style="flex:none;width:clamp(258px,24vw,330px);min-height:clamp(380px,42vw,500px);scroll-snap-align:start;background:#0d0d0d;border-radius:0;padding:clamp(28px,2.2vw,36px);display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden">
+<div style="position:absolute;top:-50px;right:-50px;width:240px;height:240px;background:radial-gradient(circle,rgba(244,145,28,.5),rgba(244,145,28,0) 68%);pointer-events:none"></div>
+<div></div>
+<div>
+<div style="font-weight:800;font-size:clamp(34px,3.1vw,50px);line-height:1.02;letter-spacing:-.025em">Born in<br>California</div>
+<div style="color:#ffffff;font-size:clamp(12px,1vw,14.5px);line-height:1.6;margin-top:14px">태양 아래에서 태어난 레이노의 철학</div>
+</div>
+</div>
+
+<div data-ph-card data-reveal class="ph-card" style="flex:none;width:clamp(258px,24vw,330px);min-height:clamp(380px,42vw,500px);scroll-snap-align:start;background:#0d0d0d;border-radius:0;padding:clamp(28px,2.2vw,36px);display:flex;flex-direction:column;justify-content:space-between;color:#fff">
+<div>
+<div style="font-weight:800;font-size:clamp(34px,3vw,52px);line-height:1;letter-spacing:-.02em">01.</div>
+<div style="font-weight:700;font-size:clamp(16px,1.3vw,20px);margin-top:clamp(16px,1.4vw,22px);letter-spacing:-.01em">완벽한 제어</div>
+<p style="color:#ffffff;line-height:1.75;font-size:clamp(13px,1vw,15.5px);margin:12px 0 0">단순한 차단이 아닌 지능적인 필터링입니다. 실내 온도를 낮춰 에어컨 부하를 줄이고, 거친 열기만 제어해 효율적인 드라이브를 만듭니다.</p>
+</div>
+</div>
+
+<div data-ph-card data-reveal class="ph-card" style="flex:none;width:clamp(258px,24vw,330px);min-height:clamp(380px,42vw,500px);scroll-snap-align:start;background:#0d0d0d;border-radius:0;padding:clamp(28px,2.2vw,36px);display:flex;flex-direction:column;justify-content:space-between;color:#fff">
+<div>
+<div style="font-weight:800;font-size:clamp(34px,3vw,52px);line-height:1;letter-spacing:-.02em">02.</div>
+<div style="font-weight:700;font-size:clamp(16px,1.3vw,20px);margin-top:clamp(16px,1.4vw,22px);letter-spacing:-.01em">본질의 시선</div>
+<p style="color:#ffffff;line-height:1.75;font-size:clamp(13px,1vw,15.5px);margin:12px 0 0">유리를 검게 가리지 않고 맑고 투명한 빛만 통과시킵니다. 운전의 집중을 방해하지 않으며, 안에서 밖을 보는 모든 순간에 본질적인 가치를 더합니다.</p>
+</div>
+</div>
+
+<div data-ph-card data-reveal class="ph-card" style="flex:none;width:clamp(258px,24vw,330px);min-height:clamp(380px,42vw,500px);scroll-snap-align:start;background:#0d0d0d;border-radius:0;padding:clamp(28px,2.2vw,36px);display:flex;flex-direction:column;justify-content:space-between;color:#fff">
+<div>
+<div style="font-weight:800;font-size:clamp(34px,3vw,52px);line-height:1;letter-spacing:-.02em">03.</div>
+<div style="font-weight:700;font-size:clamp(16px,1.3vw,20px);margin-top:clamp(16px,1.4vw,22px);letter-spacing:-.01em">공간의 진화</div>
+<p style="color:#ffffff;line-height:1.75;font-size:clamp(13px,1vw,15.5px);margin:12px 0 0">태양(Sun)에서 시작해 당신의 찬란한 일상(Shine)으로 끝나는 여정. 완벽하게 정제된 빛으로 당신과 가족이 머무는 세상을 가장 우아한 라이프스타일 공간으로 변화시킵니다.</p>
+</div>
+</div>
+
+<a data-ph-card data-reveal class="ph-card ph-cta" href="about.dc.html" style="flex:none;width:clamp(258px,24vw,330px);min-height:clamp(380px,42vw,500px);scroll-snap-align:start;background:linear-gradient(160deg,#F4911C 0%,#E07E0C 100%);border-radius:0;padding:clamp(28px,2.2vw,36px);display:flex;flex-direction:column;justify-content:space-between;color:#fff;text-decoration:none;position:relative;overflow:hidden">
+<div style="position:absolute;bottom:-60px;right:-60px;width:220px;height:220px;background:radial-gradient(circle,rgba(255,255,255,.22),rgba(255,255,255,0) 68%);pointer-events:none"></div>
+<img src="assets/rayno-mark.png" alt="RAYNO" style="height:clamp(56px,6vw,92px);width:auto;object-fit:contain;object-position:left top;align-self:flex-start;filter:drop-shadow(0 4px 14px rgba(0,0,0,.18))">
+<div>
+<div style="font-weight:700;font-size:clamp(18px,1.5vw,23px);line-height:1.35;letter-spacing:-.01em">브랜드의 모든<br>이야기를 만나보세요</div>
+<span class="ph-cta-btn" style="display:inline-flex;align-items:center;gap:9px;margin-top:clamp(20px,2vw,28px);font-size:clamp(14px,1.05vw,16px);font-weight:700"><span>더 알아보기</span><span class="ph-more-arrow" style="display:inline-flex;transition:transform .3s ease"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+</div>
+</a>
+
+</div>
+
+<div class="ph-nav" data-ph-dir="-1" style="position:absolute;left:4px;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;background:#0d0d0d;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.22);z-index:5">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<div class="ph-nav" data-ph-dir="1" style="position:absolute;right:4px;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;background:#0d0d0d;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.22);z-index:5">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+</div>
+</div>
+</section>
+
+<section id="products-zone" data-screen-label="Products" style="background:transparent;color:#1a1714;position:relative;z-index:1;padding:clamp(40px,5vw,80px) clamp(24px,5vw,80px) clamp(64px,8vw,120px);font-family:'Pretendard',sans-serif">
+<div style="max-width:1320px;margin:0 auto">
+<div class="pt-grid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,30px)">
+
+<a href="#window-film" data-reveal class="pt-card" style="text-decoration:none;color:inherit;position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:1.64/1;background:#0d0d0d;border-radius:0;padding:clamp(26px,2.4vw,38px);overflow:hidden">
+
+<img class="pt-img" src="assets/product-window.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center">
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,8,.85) 0%,rgba(8,8,8,.25) 48%,rgba(8,8,8,.05) 100%)"></div>
+<div class="pt-arrow" style="position:absolute;top:clamp(22px,2vw,32px);right:clamp(22px,2vw,32px);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(-6px)">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<div style="position:relative;z-index:1;font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.01em;color:#fff;line-height:1.3">자동차 윈도우 필름</div>
+</a>
+
+<a href="creed.dc.html" data-reveal class="pt-card" style="text-decoration:none;color:inherit;position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:1.64/1;background:#0d0d0d;border-radius:0;padding:clamp(26px,2.4vw,38px);overflow:hidden">
+
+<img class="pt-img" src="assets/product-ppf.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center">
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,8,.85) 0%,rgba(8,8,8,.25) 48%,rgba(8,8,8,.05) 100%)"></div>
+<div class="pt-arrow" style="position:absolute;top:clamp(22px,2vw,32px);right:clamp(22px,2vw,32px);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(-6px)">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<div style="position:relative;z-index:1;font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.01em;color:#fff;line-height:1.3">자동차 보호 필름</div>
+</a>
+
+<a href="blask.dc.html" data-reveal class="pt-card" style="text-decoration:none;color:inherit;position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:1.64/1;background:#0d0d0d;border-radius:0;padding:clamp(26px,2.4vw,38px);overflow:hidden">
+
+<img class="pt-img" src="assets/product-chemical.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center">
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,8,.85) 0%,rgba(8,8,8,.25) 48%,rgba(8,8,8,.05) 100%)"></div>
+<div class="pt-arrow" style="position:absolute;top:clamp(22px,2vw,32px);right:clamp(22px,2vw,32px);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(-6px)">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<div style="position:relative;z-index:1;font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.01em;color:#fff;line-height:1.3">자동차 케미컬</div>
+</a>
+
+<a href="glass-care.dc.html" data-reveal class="pt-card" style="text-decoration:none;color:inherit;position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:1.64/1;background:#0d0d0d;border-radius:0;padding:clamp(26px,2.4vw,38px);overflow:hidden">
+
+<img class="pt-img" src="assets/product-glasscare.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center">
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,8,.85) 0%,rgba(8,8,8,.25) 48%,rgba(8,8,8,.05) 100%)"></div>
+<div class="pt-arrow" style="position:absolute;top:clamp(22px,2vw,32px);right:clamp(22px,2vw,32px);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(-6px)">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<div style="position:relative;z-index:1;font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.01em;color:#fff;line-height:1.3">글라스케어 서비스</div>
+</a>
+
+</div>
+</div>
+</section>
+<section data-screen-label="Store Finder" style="background:transparent;color:#1a1714;position:relative;z-index:1;padding:clamp(56px,7vw,104px) clamp(24px,5vw,80px);font-family:'Pretendard',sans-serif">
+<div style="max-width:1320px;margin:0 auto">
+<div class="sf-grid" style="display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,0.92fr);gap:clamp(24px,4vw,64px);align-items:center">
+
+<div data-reveal>
+<h2 style="font-size:clamp(30px,4.4vw,60px);font-weight:700;letter-spacing:-.02em;margin:0;line-height:1.12">레이노 공식 시공점 찾기</h2>
+<p style="color:#6b6863;font-size:clamp(14px,1.25vw,17px);line-height:1.7;margin:clamp(16px,1.6vw,22px) 0 0;max-width:34em">전국 공식 인증 시공점에서 정품 필름과 전문 시공 품질을 경험하세요.</p>
+
+<div style="margin-top:clamp(28px,3vw,44px)">
+<div style="font-size:clamp(14px,1.1vw,16px);font-weight:600;color:#4a4744;margin-bottom:12px">검색을 원하는 위치를 입력해 주세요.</div>
+<div style="display:flex;align-items:stretch;max-width:520px;background:#fff;border:1px solid rgba(0,0,0,.14);border-radius:12px;overflow:hidden;box-shadow:0 8px 22px rgba(20,16,12,.05)">
+<input id="sf-map-input" placeholder="도시 또는 우편번호를 입력해 주세요." style="flex:1;min-width:0;background:transparent;border:0;outline:0;color:#1a1714;font-family:'Pretendard',sans-serif;font-size:clamp(14px,1.1vw,16px);padding:0 18px;height:56px">
+<button class="sf-search-btn" style="border:0;cursor:pointer;background:#F4911C;color:#fff;font-family:'Pretendard',sans-serif;font-weight:700;font-size:15px;padding:0 30px">검색</button>
+</div>
+</div>
+
+<a href="store-locator.dc.html" style="margin-top:22px;display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:#1a1714;font-size:clamp(13px,1.1vw,15px);font-weight:500">
+<span style="color:#F4911C;font-weight:700">→</span>
+<span><strong style="font-weight:700">2026 틴트오프 본선 진출자</strong>에게 시공 받기</span>
+</a>
+</div>
+
+<div data-reveal style="position:relative;width:100%;max-width:460px;aspect-ratio:1/1;margin:0 auto;background:#fff;border-radius:0;overflow:hidden;box-shadow:0 20px 50px rgba(20,16,12,.08)">
+<img src="assets/korea-map.webp" alt="대한민국 지도" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain">
+</div>
+
+</div>
+</div>
+</section>
+
+<section data-screen-label="Discover" style="background:transparent;color:#1a1714;position:relative;z-index:1;padding:clamp(48px,6vw,100px) clamp(24px,5vw,80px);font-family:'Pretendard',sans-serif">
+<div style="max-width:940px;margin:0 auto">
+<h2 data-reveal style="text-align:center;font-size:clamp(38px,6vw,72px);font-weight:800;letter-spacing:-.02em;margin:0 0 clamp(26px,4vw,52px)">Discover</h2>
+<div style="border-top:1px solid rgba(0,0,0,.12)">
+
+<a class="dv-row" data-reveal href="warranty.dc.html" style="display:flex;align-items:center;justify-content:space-between;gap:20px;text-decoration:none;color:#1a1714;padding:clamp(20px,2.2vw,30px) clamp(4px,1vw,14px);border-bottom:1px solid rgba(0,0,0,.12)">
+<span style="font-weight:700;font-size:clamp(17px,1.9vw,24px);letter-spacing:-.01em">보증서/확인서 조회</span>
+<svg class="dv-rowarrow" width="36" height="18" viewBox="0 0 40 18" fill="none" stroke="#1a1714" stroke-width="1.8"><path d="M2 9h34M29 2l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<a class="dv-row" data-reveal href="#as" style="display:flex;align-items:center;justify-content:space-between;gap:20px;text-decoration:none;color:#1a1714;padding:clamp(20px,2.2vw,30px) clamp(4px,1vw,12px);border-bottom:1px solid rgba(0,0,0,.12)">
+<span style="font-weight:700;font-size:clamp(17px,1.9vw,24px);letter-spacing:-.01em">온라인 AS 신청</span>
+<svg class="dv-rowarrow" width="36" height="18" viewBox="0 0 40 18" fill="none" stroke="#1a1714" stroke-width="1.8"><path d="M2 9h34M29 2l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<a class="dv-row" data-reveal href="pricing.dc.html" style="display:flex;align-items:center;justify-content:space-between;gap:20px;text-decoration:none;color:#1a1714;padding:clamp(20px,2.2vw,30px) clamp(4px,1vw,14px);border-bottom:1px solid rgba(0,0,0,.12)">
+<span style="font-weight:700;font-size:clamp(17px,1.9vw,24px);letter-spacing:-.01em">가격표</span>
+<svg class="dv-rowarrow" width="36" height="18" viewBox="0 0 40 18" fill="none" stroke="#1a1714" stroke-width="1.8"><path d="M2 9h34M29 2l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<a class="dv-row" data-reveal href="news.dc.html" style="display:flex;align-items:center;justify-content:space-between;gap:20px;text-decoration:none;color:#1a1714;padding:clamp(20px,2.2vw,30px) clamp(4px,1vw,14px);border-bottom:1px solid rgba(0,0,0,.12)">
+<span style="font-weight:700;font-size:clamp(17px,1.9vw,24px);letter-spacing:-.01em">브랜드 소식</span>
+<svg class="dv-rowarrow" width="36" height="18" viewBox="0 0 40 18" fill="none" stroke="#1a1714" stroke-width="1.8"><path d="M2 9h34M29 2l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<a class="dv-row" data-reveal href="creator-center.dc.html" style="display:flex;align-items:center;justify-content:space-between;gap:20px;text-decoration:none;color:#1a1714;padding:clamp(20px,2.2vw,30px) clamp(4px,1vw,14px);border-bottom:1px solid rgba(0,0,0,.12)">
+<span style="font-weight:700;font-size:clamp(17px,1.9vw,24px);letter-spacing:-.01em">크리에이터 센터</span>
+<svg class="dv-rowarrow" width="36" height="18" viewBox="0 0 40 18" fill="none" stroke="#1a1714" stroke-width="1.8"><path d="M2 9h34M29 2l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+</div>
+</div>
+</section>
+
+<footer data-screen-label="Footer" style="background:#0c0b0a;color:#fff;position:relative;z-index:1;font-family:'Pretendard',sans-serif;overflow:hidden">
+<div style="position:relative;border-bottom:1px solid rgba(255,255,255,.09);padding:clamp(44px,5.5vw,84px) clamp(24px,5vw,80px)">
+<div style="max-width:1320px;margin:0 auto;text-align:center">
+<div style="white-space:nowrap;font-weight:900;letter-spacing:-.045em;line-height:1;font-size:clamp(28px,8.8vw,140px);color:#fff"><span style="-webkit-text-stroke:1.6px rgba(255,255,255,.55);color:transparent">BORN IN</span> CALIFORNIA<span style="color:#F4911C">.</span></div>
+</div>
+</div>
+<div style="position:relative;padding:clamp(48px,5.5vw,80px) clamp(24px,5vw,80px) clamp(28px,3vw,40px)">
+<div style="max-width:1320px;margin:0 auto">
+<div class="ft-grid" style="display:grid;grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,56px);padding-bottom:clamp(40px,4vw,60px);border-bottom:1px solid rgba(255,255,255,.09)">
+<div>
+<img src="assets/rayno-logo.png" alt="RAYNO" style="height:28px;display:block">
+<div style="display:flex;gap:10px;margin-top:26px"><a href="#instagram" class="ft-soc" aria-label="Instagram" style="width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;color:#fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="#youtube" class="ft-soc" aria-label="YouTube" style="width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;color:#fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M11 9.5l4 2.5-4 2.5z" fill="currentColor" stroke="none"/></svg></a><a href="#blog" class="ft-soc" aria-label="Blog" style="width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;color:#fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5" stroke-linecap="round"/></svg></a></div>
+<div style="margin-top:30px">
+<div style="font-size:12.5px;color:#7d7a75;letter-spacing:.02em;margin-bottom:7px">고객센터</div>
+<div style="color:#fff;font-weight:800;font-size:clamp(22px,2vw,28px);letter-spacing:.01em">1588-8695</div>
+<div style="font-size:12px;color:#5f5d5a;margin-top:7px">평일 10:00–12:00 · 13:00–17:00</div>
+</div>
+</div>
+<div><div style="letter-spacing:.06em;color:#F4911C;font-size:12.5px;font-weight:700;margin-bottom:17px">자동차용</div><div style="display:flex;flex-direction:column;gap:12px;font-size:14px"><a href="#uv420" class="ft-link" style="color:#a7a49f;text-decoration:none">UV420</a><a href="ULTINUM.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">ULTINUM</a><a href="phantom-f.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">팬텀 F</a><a href="phantom-s.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">팬텀 S</a><a href="STRA.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">STRA</a><a href="#crystal-shield" class="ft-link" style="color:#a7a49f;text-decoration:none">CHRYSTAL SHIELD</a><a href="creed.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">CREED</a><a href="blask.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">BLASK</a></div></div><div><div style="letter-spacing:.06em;color:#F4911C;font-size:12.5px;font-weight:700;margin-bottom:17px">건축용</div><div style="display:flex;flex-direction:column;gap:12px;font-size:14px"><a href="trinity.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">TRINITY</a><a href="platinum.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">PLATINUM</a><a href="rescue.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">RESCUE</a><a href="premium-a60.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">PREMIUM A60</a></div><div style="margin-top:26px"></div><div style="letter-spacing:.06em;color:#F4911C;font-size:12.5px;font-weight:700;margin-bottom:17px">스마트 · 혜택</div><div style="display:flex;flex-direction:column;gap:12px;font-size:14px"><a href="nebula.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">NEBULA</a><a href="glass-care.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">GLASS CARE SERVICE</a></div></div><div><div style="letter-spacing:.06em;color:#F4911C;font-size:12.5px;font-weight:700;margin-bottom:17px">고객센터</div><div style="display:flex;flex-direction:column;gap:12px;font-size:14px"><a href="news.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">공지사항</a><a href="warranty.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">보증서/확인서 조회</a><a href="pricing.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">가격표</a><a href="store-locator.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">레이노 시공점 찾기</a></div></div><div><div style="letter-spacing:.06em;color:#F4911C;font-size:12.5px;font-weight:700;margin-bottom:17px">레이노 이야기</div><div style="display:flex;flex-direction:column;gap:12px;font-size:14px"><a href="about.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">소개</a><a href="news.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">뉴스</a><a href="news.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">브랜드 소식</a><a href="creator-center.dc.html" class="ft-link" style="color:#a7a49f;text-decoration:none">크리에이터 센터</a></div></div>
+</div>
+<div style="padding-top:clamp(28px,3vw,40px);display:flex;flex-wrap:wrap;align-items:center;row-gap:10px;font-size:12px;color:#9a9793;line-height:1.4">
+<span style="padding-right:18px"><span style="color:#c9c6c1;font-weight:700">주식회사 레이노섹터1</span></span><span style="border-left:1px solid rgba(255,255,255,.13);padding:2px 18px"><span style="color:#5f5d5a;margin-right:7px">대표이사</span><span style="color:#9a9793">김현철</span></span><span style="border-left:1px solid rgba(255,255,255,.13);padding:2px 18px"><span style="color:#5f5d5a;margin-right:7px">사업자등록번호</span><span style="color:#9a9793">355-81-02192</span></span><span style="border-left:1px solid rgba(255,255,255,.13);padding:2px 18px"><span style="color:#5f5d5a;margin-right:7px">주소</span><span style="color:#9a9793">경기도 김포시 양촌읍 양곡우회로 155</span></span><span style="border-left:1px solid rgba(255,255,255,.13);padding:2px 18px"><span style="color:#5f5d5a;margin-right:7px">FAX</span><span style="color:#9a9793">02.571.3340</span></span><span style="border-left:1px solid rgba(255,255,255,.13);padding:2px 18px"><span style="color:#5f5d5a;margin-right:7px">EMAIL</span><a href="mailto:raynokorea@raynofilm.com" class="ft-link" style="color:#a7a49f;text-decoration:none">raynokorea@raynofilm.com</a></span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px 26px;justify-content:space-between;align-items:center;margin-top:clamp(28px,3vw,40px);padding-top:clamp(22px,2.4vw,30px);border-top:1px solid rgba(255,255,255,.09)">
+<div style="display:flex;flex-wrap:wrap;gap:8px 20px;font-size:12.5px;color:#5f5d5a">
+<span>COPYRIGHT 2026 RAYNO WINDOW FILM INC. ALL RIGHTS RESERVED.</span>
+<a href="#privacy" class="ft-link" style="color:#a7a49f;text-decoration:none;font-weight:600">개인정보처리방침</a>
+<a href="#terms" class="ft-link" style="color:#5f5d5a;text-decoration:none">이용약관</a>
+</div>
+</div>
+</div>
+</div>
+</footer>
+
+<div id="wf-modal" style="position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:clamp(16px,3vw,40px);font-family:'Pretendard',sans-serif">
+<div class="wf-backdrop" style="position:absolute;inset:0;background:rgba(18,14,10,.55);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)"></div>
+<div class="wf-panel" style="position:relative;width:100%;max-width:1120px;max-height:94vh;overflow-x:hidden;overflow-y:auto;background:radial-gradient(130% 92% at 50% -8%,#1d1814 0%,#0d0b09 60%);border-radius:24px;padding:clamp(18px,2.8vw,44px) clamp(22px,4vw,56px)">
+<button class="wf-close" aria-label="닫기" style="position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:#fff;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center">✕</button>
+<h2 style="text-align:center;font-size:clamp(24px,3.4vw,42px);font-weight:800;letter-spacing:-.02em;margin:0;color:#fff">좋은 윈도우 필름은 운전의 기준을 바꿉니다.</h2>
+<p style="text-align:center;color:#a8a49e;font-size:clamp(13px,1.2vw,16px);margin:10px 0 clamp(16px,2vw,26px)">열차단부터 스타일까지, 레이노가 제안하는 프리미엄 필름을 확인해보세요.</p>
+<div class="wf-tabs" style="display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:clamp(14px,1.6vw,22px)"><button class="wf-tab wf-tab-on" data-tab="all" style="border:0;cursor:pointer;font-family:'Pretendard',sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.02em;padding:9px 18px;border-radius:100px;background:#fff;color:#141210;transition:background .25s ease,color .25s ease">전체</button><button class="wf-tab" data-tab="skin" style="border:0;cursor:pointer;font-family:'Pretendard',sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.02em;padding:9px 18px;border-radius:100px;background:transparent;color:#b4b1ac;transition:background .25s ease,color .25s ease">SKIN CARE</button><button class="wf-tab" data-tab="cool" style="border:0;cursor:pointer;font-family:'Pretendard',sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.02em;padding:9px 18px;border-radius:100px;background:transparent;color:#b4b1ac;transition:background .25s ease,color .25s ease">COOL</button><button class="wf-tab" data-tab="design" style="border:0;cursor:pointer;font-family:'Pretendard',sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.02em;padding:9px 18px;border-radius:100px;background:transparent;color:#b4b1ac;transition:background .25s ease,color .25s ease">DESIGN</button></div>
+<div class="wf-cf" style="position:relative;max-width:940px;margin:0 auto"><div class="wf-rail" style="position:relative;height:clamp(300px,50vh,460px);perspective:1700px"><a class="wf-card" data-cat="skin" href="#uv420" style="text-decoration:none;color:inherit;background:#fff;display:flex;flex-direction:column;overflow:hidden;position:absolute;top:50%;left:50%;width:clamp(238px,27vw,300px);height:clamp(280px,46vh,430px);border-radius:22px;transform:translate(-50%,-50%);transform-origin:center bottom;will-change:transform,opacity;-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:transform .55s cubic-bezier(.22,.61,.36,1),opacity .45s ease,box-shadow .35s ease,filter .35s ease;cursor:pointer"><div style="padding:clamp(22px,1.7vw,26px) clamp(20px,1.5vw,24px) clamp(16px,1.3vw,20px);display:flex;flex-direction:column;flex:1"><div style="font-size:12px;font-weight:800;letter-spacing:.06em;color:#F4911C;margin-bottom:14px">SKIN CARE</div><div style="font-family:'Pretendard',sans-serif;font-weight:800;font-size:clamp(22px,2vw,27px);letter-spacing:.01em;color:#141414;line-height:1.05">UV420</div><div style="font-size:12.5px;color:#6b6863;line-height:1.55;margin-top:10px;min-height:38px">420nm까지 유해 자외선을 차단하는 스킨케어 클리어 필름</div><div style="display:flex;gap:8px;margin-top:auto;padding-top:20px"><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">피부 보호</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">자외선 차단</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">선명한 시인성</span></div></div></div><div style="position:relative;height:clamp(132px,12vw,150px);overflow:hidden;margin-top:-2px;background:#fff"><img src="assets/card-uv420.webp" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center"><div style="position:absolute;top:0;left:0;right:0;height:74%;background:linear-gradient(to bottom,#fff 0%,#fff 24%,rgba(255,255,255,.72) 48%,rgba(255,255,255,.32) 70%,rgba(255,255,255,0) 100%);pointer-events:none"></div><span class="wf-arrow" style="position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;transition:background .3s ease,transform .3s ease"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1714" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a><a class="wf-card" data-cat="cool" href="ULTINUM.dc.html" style="text-decoration:none;color:inherit;background:#fff;display:flex;flex-direction:column;overflow:hidden;position:absolute;top:50%;left:50%;width:clamp(238px,27vw,300px);height:clamp(280px,46vh,430px);border-radius:22px;transform:translate(-50%,-50%);transform-origin:center bottom;will-change:transform,opacity;-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:transform .55s cubic-bezier(.22,.61,.36,1),opacity .45s ease,box-shadow .35s ease,filter .35s ease;cursor:pointer"><div style="padding:clamp(22px,1.7vw,26px) clamp(20px,1.5vw,24px) clamp(16px,1.3vw,20px);display:flex;flex-direction:column;flex:1"><div style="font-size:12px;font-weight:800;letter-spacing:.06em;color:#2A6FDB;margin-bottom:14px">COOL</div><div style="font-family:'Pretendard',sans-serif;font-weight:800;font-size:clamp(22px,2vw,27px);letter-spacing:.01em;color:#141414;line-height:1.05">ULTINUM</div><div style="font-size:12.5px;color:#6b6863;line-height:1.55;margin-top:10px;min-height:38px">독자적인 프리미엄 쿨링 공법을 통한 압도적인 열차단</div><div style="display:flex;gap:8px;margin-top:auto;padding-top:20px"><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">압도적 열차단</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V5a2 2 0 0 0-4 0v9.76a4 4 0 1 0 4 0z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">실내 온도 관리</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l3 6-9 12L3 9z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">프리미엄 쿨링</span></div></div></div><div style="position:relative;height:clamp(132px,12vw,150px);overflow:hidden;margin-top:-2px;background:#fff"><img src="assets/card-ultinum.webp" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center"><div style="position:absolute;top:0;left:0;right:0;height:74%;background:linear-gradient(to bottom,#fff 0%,#fff 24%,rgba(255,255,255,.72) 48%,rgba(255,255,255,.32) 70%,rgba(255,255,255,0) 100%);pointer-events:none"></div><span class="wf-arrow" style="position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;transition:background .3s ease,transform .3s ease"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1714" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a><a class="wf-card" data-cat="cool" href="phantom-f.dc.html" style="text-decoration:none;color:inherit;background:#fff;display:flex;flex-direction:column;overflow:hidden;position:absolute;top:50%;left:50%;width:clamp(238px,27vw,300px);height:clamp(280px,46vh,430px);border-radius:22px;transform:translate(-50%,-50%);transform-origin:center bottom;will-change:transform,opacity;-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:transform .55s cubic-bezier(.22,.61,.36,1),opacity .45s ease,box-shadow .35s ease,filter .35s ease;cursor:pointer"><div style="padding:clamp(22px,1.7vw,26px) clamp(20px,1.5vw,24px) clamp(16px,1.3vw,20px);display:flex;flex-direction:column;flex:1"><div style="font-size:12px;font-weight:800;letter-spacing:.06em;color:#2A6FDB;margin-bottom:14px">COOL</div><div style="font-family:'Pretendard',sans-serif;font-weight:800;font-size:clamp(22px,2vw,27px);letter-spacing:.01em;color:#141414;line-height:1.05"><span style="font-weight:800">팬텀 F</span></div><div style="font-size:12.5px;color:#6b6863;line-height:1.55;margin-top:10px;min-height:38px">최대 40% 미세화된 초미립자 나노 카본 세라믹 설계로 시인성 극대화</div><div style="display:flex;gap:8px;margin-top:auto;padding-top:20px"><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">뛰어난 시인성</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">눈부심 저감</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V5a2 2 0 0 0-4 0v9.76a4 4 0 1 0 4 0z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">열차단 성능</span></div></div></div><div style="position:relative;height:clamp(132px,12vw,150px);overflow:hidden;margin-top:-2px;background:#fff"><img src="assets/card-phantom-f.webp" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center"><div style="position:absolute;top:0;left:0;right:0;height:74%;background:linear-gradient(to bottom,#fff 0%,#fff 24%,rgba(255,255,255,.72) 48%,rgba(255,255,255,.32) 70%,rgba(255,255,255,0) 100%);pointer-events:none"></div><span class="wf-arrow" style="position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;transition:background .3s ease,transform .3s ease"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1714" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a><a class="wf-card" data-cat="cool" href="phantom-s.dc.html" style="text-decoration:none;color:inherit;background:#fff;display:flex;flex-direction:column;overflow:hidden;position:absolute;top:50%;left:50%;width:clamp(238px,27vw,300px);height:clamp(280px,46vh,430px);border-radius:22px;transform:translate(-50%,-50%);transform-origin:center bottom;will-change:transform,opacity;-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:transform .55s cubic-bezier(.22,.61,.36,1),opacity .45s ease,box-shadow .35s ease,filter .35s ease;cursor:pointer"><div style="padding:clamp(22px,1.7vw,26px) clamp(20px,1.5vw,24px) clamp(16px,1.3vw,20px);display:flex;flex-direction:column;flex:1"><div style="font-size:12px;font-weight:800;letter-spacing:.06em;color:#2A6FDB;margin-bottom:14px">COOL</div><div style="font-family:'Pretendard',sans-serif;font-weight:800;font-size:clamp(22px,2vw,27px);letter-spacing:.01em;color:#141414;line-height:1.05"><span style="font-weight:800">팬텀 S</span></div><div style="font-size:12.5px;color:#6b6863;line-height:1.55;margin-top:10px;min-height:38px">나노 카본 세라믹 기술로 구현한 일상에 최적화된 열차단 성능</div><div style="display:flex;gap:8px;margin-top:auto;padding-top:20px"><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">우수한 열차단</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">선명한 시인성</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l3 6-9 12L3 9z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">프리미엄 내구성</span></div></div></div><div style="position:relative;height:clamp(132px,12vw,150px);overflow:hidden;margin-top:-2px;background:#fff"><img src="assets/card-phantom-s.webp" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center"><div style="position:absolute;top:0;left:0;right:0;height:74%;background:linear-gradient(to bottom,#fff 0%,#fff 24%,rgba(255,255,255,.72) 48%,rgba(255,255,255,.32) 70%,rgba(255,255,255,0) 100%);pointer-events:none"></div><span class="wf-arrow" style="position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;transition:background .3s ease,transform .3s ease"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1714" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a><a class="wf-card" data-cat="design" href="STRA.dc.html" style="text-decoration:none;color:inherit;background:#fff;display:flex;flex-direction:column;overflow:hidden;position:absolute;top:50%;left:50%;width:clamp(238px,27vw,300px);height:clamp(280px,46vh,430px);border-radius:22px;transform:translate(-50%,-50%);transform-origin:center bottom;will-change:transform,opacity;-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:transform .55s cubic-bezier(.22,.61,.36,1),opacity .45s ease,box-shadow .35s ease,filter .35s ease;cursor:pointer"><div style="padding:clamp(22px,1.7vw,26px) clamp(20px,1.5vw,24px) clamp(16px,1.3vw,20px);display:flex;flex-direction:column;flex:1"><div style="font-size:12px;font-weight:800;letter-spacing:.06em;color:#1F8A5B;margin-bottom:14px">DESIGN</div><div style="font-family:'Pretendard',sans-serif;font-weight:800;font-size:clamp(22px,2vw,27px);letter-spacing:.01em;color:#141414;line-height:1.05">STRA</div><div style="font-size:12.5px;color:#6b6863;line-height:1.55;margin-top:10px;min-height:38px">정밀 광학 기술 위에 구현한 감각적인 스퍼터링 반사 필름</div><div style="display:flex;gap:8px;margin-top:auto;padding-top:20px"><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">감각적 반사</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l3 6-9 12L3 9z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">스타일리시</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;min-width:0"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#3a3733" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg><span style="font-size:10.5px;color:#8a8783;letter-spacing:-.02em;text-align:center;line-height:1.25;word-break:keep-all">우수한 내구성</span></div></div></div><div style="position:relative;height:clamp(132px,12vw,150px);overflow:hidden;margin-top:-2px;background:#fff"><img src="assets/card-stra.webp" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center"><div style="position:absolute;top:0;left:0;right:0;height:74%;background:linear-gradient(to bottom,#fff 0%,#fff 24%,rgba(255,255,255,.72) 48%,rgba(255,255,255,.32) 70%,rgba(255,255,255,0) 100%);pointer-events:none"></div><span class="wf-arrow" style="position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;transition:background .3s ease,transform .3s ease"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1714" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a></div>
+</div><button class="wf-prev" aria-label="이전" style="position:absolute;top:calc(50% - 40px);left:-4px;z-index:250;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .25s ease"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button><button class="wf-next" aria-label="다음" style="position:absolute;top:calc(50% - 40px);right:-4px;z-index:250;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .25s ease"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button><div class="wf-dots" style="display:flex;justify-content:center;gap:9px;margin-top:clamp(20px,2.4vw,32px)"></div></div>
+</div>
+
+<div class="rn-toast" id="rn-toast">준비 중인 페이지입니다</div>
+
+<div id="main-menu" style="position:fixed;inset:0;z-index:1100;display:none;font-family:'Pretendard',sans-serif">
+<div class="mn-backdrop" style="position:absolute;inset:0;background:rgba(8,7,6,.4);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)"></div>
+<div class="mn-panel2" style="position:absolute;top:0;left:0;right:0;background:#fff;padding:clamp(22px,2.4vw,34px) clamp(24px,5vw,72px) clamp(40px,5vw,60px);box-shadow:0 30px 70px rgba(0,0,0,.2);max-height:100%;overflow-y:auto">
+<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:clamp(28px,3.4vw,48px)">
+<a href="index.dc.html" aria-label="RAYNO 홈" style="display:block"><img src="assets/rayno-logo.png" alt="RAYNO" style="height:22px;width:auto;filter:invert(1)"></a>
+<button class="mn-close" aria-label="메뉴 닫기" style="width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;color:#1a1714;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .25s ease,border-color .25s ease">✕</button>
+</div>
+<div class="mn-cols" style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(20px,2.5vw,44px)"><div class="mn-col"><div style="font-family:'Pretendard',sans-serif;font-weight:700;font-size:15.5px;color:#1a1714;letter-spacing:-.01em">자동차용</div><span style="display:block;width:38px;height:3px;background:#F4911C;border-radius:2px;margin:13px 0 16px"></span><div><a class="mn-col-link" href="#uv420" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">UV420</a><a class="mn-col-link" href="ULTINUM.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">ULTINUM</a><a class="mn-col-link" href="phantom-f.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">팬텀 F</a><a class="mn-col-link" href="phantom-s.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">팬텀 S</a><a class="mn-col-link" href="STRA.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">STRA</a><a class="mn-col-link" href="#crystal-shield" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">CHRYSTAL SHIELD</a><a class="mn-col-link" href="creed.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">CREED</a><a class="mn-col-link" href="blask.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">BLASK</a></div></div><div class="mn-col"><div style="font-family:'Pretendard',sans-serif;font-weight:700;font-size:15.5px;color:#1a1714;letter-spacing:-.01em">건축용</div><span style="display:block;width:38px;height:3px;background:#F4911C;border-radius:2px;margin:13px 0 16px"></span><div><a class="mn-col-link" href="trinity.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">TRINITY</a><a class="mn-col-link" href="platinum.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">PLATINUM</a><a class="mn-col-link" href="rescue.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">RESCUE</a><a class="mn-col-link" href="premium-a60.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">PREMIUM A60</a></div></div><div class="mn-col"><div style="font-family:'Pretendard',sans-serif;font-weight:700;font-size:15.5px;color:#1a1714;letter-spacing:-.01em">스마트 · 혜택</div><span style="display:block;width:38px;height:3px;background:#F4911C;border-radius:2px;margin:13px 0 16px"></span><div><a class="mn-col-link" href="nebula.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">NEBULA</a><a class="mn-col-link" href="glass-care.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">GLASS CARE SERVICE</a></div></div><div class="mn-col"><div style="font-family:'Pretendard',sans-serif;font-weight:700;font-size:15.5px;color:#1a1714;letter-spacing:-.01em">고객센터</div><span style="display:block;width:38px;height:3px;background:#F4911C;border-radius:2px;margin:13px 0 16px"></span><div><a class="mn-col-link" href="news.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">공지사항</a><a class="mn-col-link" href="warranty.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">보증서/확인서 조회</a><a class="mn-col-link" href="pricing.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">가격표</a><a class="mn-col-link" href="store-locator.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">레이노 시공점 찾기</a></div></div><div class="mn-col"><div style="font-family:'Pretendard',sans-serif;font-weight:700;font-size:15.5px;color:#1a1714;letter-spacing:-.01em">레이노 이야기</div><span style="display:block;width:38px;height:3px;background:#F4911C;border-radius:2px;margin:13px 0 16px"></span><div><a class="mn-col-link" href="about.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">소개</a><a class="mn-col-link" href="news.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">뉴스</a><a class="mn-col-link" href="news.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">브랜드 소식</a><a class="mn-col-link" href="creator-center.dc.html" style="display:block;padding:10px 0;color:#5f5d5a;font-size:14.5px;letter-spacing:-.01em;text-decoration:none;transition:color .2s ease">크리에이터 센터</a></div></div></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount(){
+    this.__scrollFns = [];
+    let ticking = false;
+    const runFns = () => { ticking = false; this.__scrollFns.forEach((fn) => { try { fn(); } catch(e){} }); };
+    window.addEventListener('scroll', () => { if(ticking) return; ticking = true; requestAnimationFrame(runFns); }, { passive: true });
+    this.regScroll = (fn) => { this.__scrollFns.push(fn); fn(); };
+    this.wire(); this.setupReveal(); this.setupParallax(); this.setupHeroSlides(); this.setupHeroVideo(); this.setupStoreMap(); this.setupWindowFilmModal(); this.setupMainMenu(); this.setupPhiloGradient(); this.setupPhiloCards(); this.setupConcierge(); this.setupToTop(); this.setupPlaceholders(); this.setupProductsBg(); this.setupSpotlight();
+  }
+  setupSpotlight(){
+    if(document.body.__spotWired) return; document.body.__spotWired = true;
+    const cards = document.querySelectorAll('.pt-card');
+    cards.forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        card.style.setProperty('--spot', '1');
+      });
+      card.addEventListener('pointerleave', () => card.style.setProperty('--spot', '0'));
+    });
+  }
+  setupProductsBg(){
+    const sec = document.getElementById('products-zone');
+    const bg = document.getElementById('bg-fx');
+    if(!sec || !bg) return;
+    const c0 = [251,250,248];   // #fbfaf8 base (identical to current backdrop → seamless at t=0)
+    const cTop = [20,19,18];    // near-black (viewport top)
+    const cBot = [2,2,2];       // black (viewport bottom) → vertical black gradient
+    const mixCh = (a, b, t) => Math.round(a + (b - a) * t);
+    const update = () => {
+      const r = sec.getBoundingClientRect();
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      const secCenter = r.top + r.height / 2;
+      const viewCenter = vh / 2;
+      let dist = Math.abs(secCenter - viewCenter) / (r.height / 2 + vh / 2);
+      dist = Math.min(1, Math.max(0, dist));
+      let t = 1 - dist * 1.5;            // narrow the dark zone so neighbours stay light
+      t = Math.min(1, Math.max(0, t));
+      t = t * t * (3 - 2 * t);           // smoothstep
+      const top = 'rgb(' + mixCh(c0[0], cTop[0], t) + ',' + mixCh(c0[1], cTop[1], t) + ',' + mixCh(c0[2], cTop[2], t) + ')';
+      const bot = 'rgb(' + mixCh(c0[0], cBot[0], t) + ',' + mixCh(c0[1], cBot[1], t) + ',' + mixCh(c0[2], cBot[2], t) + ')';
+      // one fixed full-viewport layer → no section edges, no visible line anywhere
+      bg.style.background = 'linear-gradient(180deg,' + top + ',' + bot + ')';
+    };
+    this.regScroll(update);
+    window.addEventListener('resize', update, { passive: true });
+  }
+  setupPlaceholders(){
+    if(this.__phl) return;
+    this.__phl = true;
+    const toast = document.getElementById('rn-toast');
+    let t;
+    const show = (msg) => {
+      if(!toast) return;
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(t);
+      t = setTimeout(() => toast.classList.remove('show'), 1900);
+    };
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if(!a) return;
+      const href = a.getAttribute('href');
+      if(href === '#window-film') return;
+      e.preventDefault();
+      show('준비 중인 페이지입니다');
+    });
+  }
+  setupConcierge(){
+    const fab = document.getElementById('ai-fab');
+    const close = document.getElementById('ai-fab-close');
+    if(!fab || !close || close.__wired) return;
+    close.__wired = true;
+    close.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); fab.classList.add('hidden'); });
+    const onScroll = () => { fab.classList.toggle('collapsed', (window.scrollY || window.pageYOffset) > 140); };
+    this.regScroll(onScroll);
+  }
+  setupToTop(){
+    const btn = document.getElementById('to-top');
+    if(!btn || btn.__wired) return;
+    btn.__wired = true;
+    btn.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    this.regScroll(() => { btn.classList.toggle('show', (window.scrollY || window.pageYOffset) > 480); });
+  }
+  setupPhiloCards(){
+    const sec = document.querySelector('[data-screen-label="Philosophy"]');
+    const track = sec && sec.querySelector('.ph-track');
+    if(!track || track.__cwired) return;
+    track.__cwired = true;
+    const cards = [...track.querySelectorAll('.ph-card')].filter((c) => /\b0[1-9]\./.test(c.textContent));
+    if(!cards.length) return;
+    const from = [13, 13, 13], to = [244, 145, 28];
+    const mix = (t) => 'rgb(' + from.map((f, i) => Math.round(f + (to[i] - f) * t)).join(',') + ')';
+    cards.forEach((c) => { c.style.transition = 'background .35s ease'; });
+    const update = () => {
+      const r = sec.getBoundingClientRect();
+      const vh = window.innerHeight || 800;
+      // 0 when the section just enters at the bottom, 1 when it has scrolled well up
+      const p = Math.max(0, Math.min(1, (vh * 0.85 - r.top) / (vh * 0.7)));
+      cards.forEach((c, i) => {
+        const local = Math.max(0, Math.min(1, (p - i * 0.18) / 0.34));
+        c.style.background = mix(local);
+      });
+    };
+    this.regScroll(update);
+    window.addEventListener('resize', update, { passive: true });
+  }
+  setupPhiloGradient(){
+    const el = document.getElementById('philo-title');
+    if(!el || el.__wired) return;
+    el.__wired = true;
+    const update = () => {
+      const r = el.getBoundingClientRect();
+      const vh = window.innerHeight || 800;
+      let p = (vh - r.top) / (vh * 0.72);
+      p = Math.max(0, Math.min(1, p));
+      el.style.backgroundPosition = ((1 - p) * 100) + '% 0';
+    };
+    this.regScroll(update);
+    window.addEventListener('resize', update, { passive: true });
+  }
+  setupMainMenu(){
+    const menu = document.getElementById('main-menu');
+    const btn = document.getElementById('menu-btn');
+    if(!menu || !btn || menu.__wired) return;
+    menu.__wired = true;
+    const open = () => { menu.style.display = 'block'; document.body.style.overflow = 'hidden'; };
+    const close = () => { menu.style.display = 'none'; document.body.style.overflow = ''; };
+    btn.addEventListener('click', open);
+    menu.querySelector('.mn-close').addEventListener('click', close);
+    menu.querySelector('.mn-backdrop').addEventListener('click', close);
+    menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', close));
+    document.addEventListener('keydown', (e) => { if(e.key === 'Escape' && menu.style.display === 'block') close(); });
+  }
+  setupWindowFilmModal(){
+    const modal = document.getElementById('wf-modal');
+    const trigger = document.querySelector('a[href="#window-film"]');
+    if(!modal || !trigger || modal.__wired) return;
+    modal.__wired = true;
+    const open = (e) => { if(e) e.preventDefault(); modal.style.display = 'flex'; document.body.style.overflow = 'hidden'; };
+    const close = () => { modal.style.display = 'none'; document.body.style.overflow = ''; };
+    trigger.addEventListener('click', open);
+    modal.querySelector('.wf-close').addEventListener('click', close);
+    modal.querySelector('.wf-backdrop').addEventListener('click', close);
+    document.addEventListener('keydown', (e) => { if(e.key === 'Escape' && modal.style.display === 'flex') close(); });
+    const tabs = [...modal.querySelectorAll('.wf-tab')];
+    const cards = [...modal.querySelectorAll('.wf-card')];
+    cards.forEach((c) => {
+      if(c.__dim) return;
+      const d = document.createElement('span');
+      d.className = 'wf-dim';
+      d.style.cssText = 'position:absolute;inset:0;background:#0f0c09;opacity:0;pointer-events:none;transition:opacity .4s ease;border-radius:inherit;z-index:6';
+      c.appendChild(d);
+      c.__dim = d;
+    });
+    const rail = modal.querySelector('.wf-rail');
+    const dotsWrap = modal.querySelector('.wf-dots');
+    const cf = { cat: 'all', idx: 0 };
+    const visible = () => cards.filter((c) => cf.cat === 'all' || c.getAttribute('data-cat') === cf.cat);
+    const buildDots = () => {
+      const n = visible().length;
+      dotsWrap.innerHTML = '';
+      for(let i = 0; i < n; i++){
+        const d = document.createElement('button');
+        d.setAttribute('aria-label', (i + 1) + '번 카드');
+        d.style.cssText = 'width:8px;height:8px;padding:0;border:0;border-radius:50%;cursor:pointer;background:rgba(255,255,255,.28);transition:background .25s ease,transform .25s ease';
+        d.addEventListener('click', () => { cf.idx = i; layout(); });
+        dotsWrap.appendChild(d);
+      }
+    };
+    const layout = () => {
+      const vis = visible();
+      cards.forEach((c) => { c.style.display = vis.includes(c) ? 'flex' : 'none'; });
+      if(cf.idx < 0) cf.idx = 0;
+      if(cf.idx > vis.length - 1) cf.idx = vis.length - 1;
+      const w = rail.getBoundingClientRect().width || 900;
+      const spread = Math.min(150, Math.max(90, w * 0.17));
+      vis.forEach((c, i) => {
+        const off = i - cf.idx;
+        const abs = Math.abs(off);
+        const hidden = abs > 3;
+        const sc = Math.max(0.7, 1 - abs * 0.08);
+        c.style.transform = 'translate(-50%,-50%) translateX(' + (off * spread) + 'px) translateY(' + (abs * abs * 5) + 'px) rotate(' + (off * 7) + 'deg) scale(' + sc + ')';
+        c.style.zIndex = String(100 - abs);
+        c.style.opacity = hidden ? '0' : '1';
+        c.style.pointerEvents = hidden ? 'none' : 'auto';
+        c.style.filter = off === 0 ? 'none' : 'brightness(0.82) saturate(0.96)';
+        c.style.boxShadow = off === 0 ? '0 44px 90px -30px rgba(0,0,0,.75)' : '0 26px 60px -30px rgba(0,0,0,.6)';
+        if(c.__dim) c.__dim.style.opacity = '0';
+      });
+      [...dotsWrap.children].forEach((d, i) => {
+        const on = i === cf.idx;
+        d.style.background = on ? '#F4911C' : 'rgba(255,255,255,.28)';
+        d.style.transform = on ? 'scale(1.35)' : 'scale(1)';
+      });
+    };
+    cards.forEach((c) => c.addEventListener('click', (e) => {
+      const pos = visible().indexOf(c);
+      if(pos !== -1 && pos !== cf.idx){ e.preventDefault(); cf.idx = pos; layout(); }
+    }));
+    const step = (d) => { cf.idx += d; layout(); };
+    modal.querySelector('.wf-prev').addEventListener('click', () => step(-1));
+    modal.querySelector('.wf-next').addEventListener('click', () => step(1));
+    document.addEventListener('keydown', (e) => {
+      if(modal.style.display !== 'flex') return;
+      if(e.key === 'ArrowLeft') step(-1);
+      else if(e.key === 'ArrowRight') step(1);
+    });
+    let sx = null;
+    rail.addEventListener('pointerdown', (e) => { sx = e.clientX; });
+    rail.addEventListener('pointerup', (e) => {
+      if(sx === null) return;
+      const dx = e.clientX - sx; sx = null;
+      if(Math.abs(dx) > 45) step(dx < 0 ? 1 : -1);
+    });
+    tabs.forEach((tab) => tab.addEventListener('click', () => {
+      const k = tab.getAttribute('data-tab');
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.classList.toggle('wf-tab-on', on);
+        t.style.background = on ? '#fff' : 'transparent';
+        t.style.color = on ? '#141210' : '#b4b1ac';
+      });
+      cf.cat = k; buildDots(); cf.idx = Math.floor((visible().length - 1) / 2); layout();
+    }));
+    trigger.addEventListener('click', () => requestAnimationFrame(() => requestAnimationFrame(layout)));
+    window.addEventListener('resize', () => { if(modal.style.display === 'flex') layout(); });
+    buildDots(); cf.idx = Math.floor((visible().length - 1) / 2); layout();
+  }
+  setupStoreMap(){
+    const input = document.getElementById('sf-map-input');
+    const btn = document.querySelector('.sf-search-btn');
+    if(!btn || btn.__wired) return;
+    btn.__wired = true;
+    const runSearch = () => {
+      const v = ((input && input.value) || '').trim();
+      const url = 'store-locator.dc.html' + (v ? ('?region=' + encodeURIComponent(v)) : '');
+      window.open(url, '_blank', 'noopener');
+    };
+    btn.addEventListener('click', runSearch);
+    if(input) input.addEventListener('keydown', (e) => { if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+  }
+  setupHeroVideo(){
+    if(this.__hv) return;
+    const v = document.getElementById('hero-video');
+    if(!v) return;
+    this.__hv = true;
+    v.muted = true;
+    v.loop = true;
+    v.setAttribute('loop', '');
+    const reveal = () => { v.style.opacity = '1'; };
+    const tryPlay = () => {
+      if(v.ended || v.currentTime >= (v.duration || 1e9) - 0.05){ try{ v.currentTime = 0; }catch(e){} }
+      const p = v.play();
+      if(p && p.catch) p.catch(() => {});
+    };
+    // reveal + play on every readiness signal
+    ['loadeddata','canplay','canplaythrough','playing'].forEach((ev) => {
+      v.addEventListener(ev, () => { reveal(); tryPlay(); });
+    });
+    // if it ever ends (loop failed to restart), rewind and replay
+    v.addEventListener('ended', () => { try{ v.currentTime = 0; }catch(e){} tryPlay(); });
+    if(v.readyState >= 2){ reveal(); tryPlay(); }
+    // permanent watchdog: if paused/stalled/ended while visible, nudge it back
+    setInterval(() => {
+      if(document.hidden) return;
+      if(v.paused || v.ended){ tryPlay(); }
+    }, 1000);
+    // resume when tab becomes visible again
+    document.addEventListener('visibilitychange', () => { if(!document.hidden) tryPlay(); });
+    // fallback: first user interaction unlocks autoplay on strict browsers
+    const onInteract = () => { tryPlay(); };
+    ['pointerdown','touchstart','keydown','scroll'].forEach((ev) => {
+      window.addEventListener(ev, onInteract, { once: true, passive: true });
+    });
+  }
+  setupHeroSlides(){
+    if(this.__hs) return;
+    const slides = [...document.querySelectorAll('.hero-slide')];
+    const dots = [...document.querySelectorAll('.hero-dot')];
+    if(slides.length < 2) return;
+    this.__hs = true;
+    let i = 0;
+    const show = (n) => {
+      i = (n + slides.length) % slides.length;
+      slides.forEach((s, k) => { s.style.opacity = k === i ? '1' : '0'; s.style.zIndex = '0'; });
+      dots.forEach((d, k) => { d.style.background = k === i ? 'rgba(255,255,255,.9)' : 'rgba(255,255,255,.35)'; });
+    };
+    const advance = () => show(i + 1);
+    let timer = setInterval(advance, 5000);
+    dots.forEach((d) => d.addEventListener('click', () => {
+      show(parseInt(d.getAttribute('data-slide'), 10));
+      clearInterval(timer); timer = setInterval(advance, 5000);
+    }));
+    show(0);
+  }
+  componentDidUpdate(){ this.wire(); this.setupReveal(); }
+  setupReveal(){
+    if(!this.__rvIO){
+      this.__rvIO = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          const el = en.target;
+          if(en.isIntersecting && !el.__on){
+            el.__on = true;
+            setTimeout(() => { if(el.__on){ el.style.opacity = '1'; el.style.transform = 'translateY(0)'; } }, (el.__rvd || 0) * 110);
+          } else if(!en.isIntersecting && el.__on){
+            el.__on = false;
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+          }
+        });
+      }, { threshold: 0.06, rootMargin: '0px 0px -8% 0px' });
+    }
+    document.querySelectorAll('[data-reveal]').forEach((el) => {
+      if(el.__rv) return;
+      el.__rv = true;
+      const sibs = Array.from(el.parentElement.children).filter((c) => c.hasAttribute('data-reveal'));
+      el.__rvd = Math.max(0, sibs.indexOf(el));
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(30px)';
+      el.style.transition = 'opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1)';
+      this.__rvIO.observe(el);
+    });
+  }
+  setupParallax(){
+    if(this.__plx) return;
+    const imgs = [...document.querySelectorAll('[data-hero-img]')];
+    if(!imgs.length) return;
+    this.__plx = true;
+    const update = () => {
+      const y = window.scrollY || window.pageYOffset || 0;
+      imgs.forEach((img) => { img.style.transform = 'translate3d(0,' + (y * 0.15) + 'px,0) scale(1.1)'; });
+    };
+    this.regScroll(update);
+  }
+  wire(){
+    if(this.__phTimer){ clearInterval(this.__phTimer); this.__phTimer = null; }
+    const track = document.querySelector('.ph-track');
+    if(!track) return;
+    document.querySelectorAll('[data-ph-dir]').forEach((btn) => {
+      if(btn.__phWired) return;
+      btn.__phWired = true;
+      btn.addEventListener('click', () => {
+        const card = track.querySelector('[data-ph-card]');
+        const w = card ? card.getBoundingClientRect().width : 300;
+        this.animateScroll(track, parseInt(btn.dataset.phDir, 10) * (w + 20));
+      });
+    });
+  }
+  animateScroll(t, delta){
+    const start = t.scrollLeft;
+    const max = t.scrollWidth - t.clientWidth;
+    const target = Math.max(0, Math.min(max, start + delta));
+    const dur = 440;
+    const t0 = performance.now();
+    const ease = (p) => 1 - Math.pow(1 - p, 3);
+    const frame = (now) => {
+      const p = Math.min(1, (now - t0) / dur);
+      t.scrollLeft = start + (target - start) * ease(p);
+      if(p < 1) requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  }
+  renderVals(){ return {}; }
+}
+</script>
+</body>
+</html>
